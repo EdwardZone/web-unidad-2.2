@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Etiquetas html</title>
+    <style>
+        .container {
+            display: flex;
+        }
+
+        main {
+            flex: 5;
+        }
+
+        main h2 {
+            color: rgb(32, 104, 70);
+            border-bottom: solid gray;
+            padding-bottom: 5px;
+        }
+
+        .column h2 {
+            color: black;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        main h3 {
+            color: rgb(0, 115, 255);
+            margin-bottom: 10px;
+            
+        }
+
+        .label-container {
+            display:flex;
+            gap: 30px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background: #f2f1f1;
+        }
+
+        .label-container p {
+            color: #4f2f20;
+            font-size: 17px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        aside {
+            flex: 1;
+            background: #f2f2f2;
+            padding: 10px;
+            margin: 20px 15px;
+            position: sticky;
+            top: 30px;
+            align-self: flex-start;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 3px 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        a:hover {
+            color: blue;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <main>
+            <h1>102 Etiquetas html</h1>
+            <div class="label-container">
+                <div class="column">
+                    <h2>Descripción</h2>
+                </div>
+                <div class="column">
+                    <h2>Ejemplo de Uso</h2>
+                </div>
+                <div class="column">
+                    <h2>Elemento Adicional</h2>
+                </div>
+            </div>
+
+            <h2 id="estructura">Estructura básica del documento</h2>
+            <h3>1. &lt;html&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Es la etiqueta raíz del documento HTML. Todo el contenido de la página debe estar dentro de ella.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;html lang="es"&gt; &lt;/html&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede incluir el atributo <strong>lang</strong> para indicar el idioma del documento.</p>
+                </div>
+            </div>
+
+            <h3>2. &lt;head&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Contiene metadatos y configuraciones del documento que no se muestran directamente en la página.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;head&gt;&lt;title&gt;Mi sitio&lt;/title&gt;&lt;/head&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Incluye etiquetas como meta, link, style y script.</p>
+                </div>
+            </div>
+            
+            <h3>3. &lt;title&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define el título que aparece en la pestaña del navegador.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;title&gt;Página Web&lt;/title&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Es fundamental para el SEO y debe ser único por página.</p>
+                </div>
+            </div>
+
+            <h3>4. &lt;body&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Contiene todo el contenido visible de la página web.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;body&gt;&lt;h1&gt;Hola&lt;/h1&gt;&lt;/body&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Solo puede existir una etiqueta body por documento.</p>
+                </div>
+            </div>
+
+            <h3>5. &lt;meta&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define metadatos como el conjunto de caracteres o configuración responsive.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;meta charset="UTF-8"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>No tiene etiqueta de cierre.</p>
+                </div>
+            </div>
+
+            <h3>6. &lt;link&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Conecta recursos externos como hojas de estilo CSS.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;link rel="stylesheet" href="estilos.css"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se coloca dentro del head.</p>
+                </div>
+            </div>
+
+            <h3>7. &lt;style&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Permite escribir reglas CSS directamente en el documento HTML.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;style&gt;body{background:gray;}&lt;/style&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa dentro del head.</p>
+                </div>
+            </div>
+
+            <h3>8. &lt;script&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta o enlaza código JavaScript.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;script src="app.js"&gt;&lt;/script&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede colocarse en head o antes de cerrar body.</p>
+                </div>
+            </div>
+
+            <h3>9. &lt;base&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define la URL base para todos los enlaces relativos del documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;base href="https://ejemplo.com/"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Solo puede existir una por documento.</p>
+                </div>
+            </div>
+
+            <h3>10. &lt;noscript&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Muestra contenido alternativo si JavaScript está deshabilitado.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;noscript&gt;Activa JS&lt;/noscript&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Mejora accesibilidad y compatibilidad.</p>
+                </div>
+            </div>
+
+            <h2 id="semantica">Estructura semántica</h2>
+            <h3>11. &lt;header&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa el encabezado de una página o sección.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;header&gt;&lt;h1&gt;Mi Blog&lt;/h1&gt;&lt;/header&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede contener logo, menú o título.</p>
+                </div>
+            </div>
+
+            <h3>12. &lt;nav&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Contiene enlaces de navegación principales.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;nav&gt;&lt;a href="#"&gt;Inicio&lt;/a&gt;&lt;/nav&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Ayuda a la estructura semántica del sitio.</p>
+                </div>
+            </div>
+
+            <h3>13. &lt;main&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Contiene el contenido principal único del documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;main&gt;Contenido&lt;/main&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Solo debe existir uno por página.</p>
+                </div>
+            </div>
+
+            <h3>14. &lt;section&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa contenido relacionado temáticamente.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;section&gt;&lt;h2&gt;Noticias&lt;/h2&gt;&lt;/section&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Normalmente incluye un encabezado.</p>
+                </div>
+            </div>
+
+            <h3>15. &lt;article&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa contenido independiente como noticias o entradas de blog.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;article&gt;&lt;h2&gt;Post&lt;/h2&gt;&lt;/article&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede reutilizarse fuera del contexto original.</p>
+                </div>
+            </div>
+
+            <h3>16. &lt;aside&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa contenido complementario o secundario relacionado con el contenido principal.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;aside&gt;Publicidad&lt;/aside&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa comúnmente para barras laterales.</p>
+                </div>
+            </div>
+
+            <h3>17. &lt;footer&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define el pie de página de una sección o documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;footer&gt;© 2026&lt;/footer&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede contener información legal o enlaces adicionales.</p>
+                </div>
+            </div>
+
+            <h3>18. &lt;address&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Proporciona información de contacto del autor o propietario.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;address&gt;correo@ejemplo.com&lt;/address&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe usarse solo para información de contacto.</p>
+                </div>
+            </div>
+
+            <h3>19. &lt;hgroup&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupaba encabezados relacionados, actualmente está obsoleta.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;hgroup&gt;&lt;h1&gt;Título&lt;/h1&gt;&lt;/hgroup&gt;</p>
+                </div>
+                <div class="column">
+                    <p>No se recomienda su uso en HTML moderno.</p>
+                </div>
+            </div>
+
+            <h3>20. &lt;figure&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Contenedor para contenido multimedia como imágenes o gráficos.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;figure&gt;&lt;img src="foto.jpg"&gt;&lt;/figure&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede incluir una etiqueta figcaption.</p>
+                </div>
+            </div>
+
+            <h3>21. &lt;figcaption&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una leyenda o descripción para un elemento figure.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;figcaption&gt;Descripción&lt;/figcaption&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe estar dentro de figure.</p>
+                </div>
+            </div>
+
+
+            <h2 id="encabezados">Encabezados y texto</h2>
+            <h3>22. &lt;h1&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de nivel más alto en la jerarquía del documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h1&gt;Título Principal&lt;/h1&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe haber solo uno principal por página.</p>
+                </div>
+            </div>
+
+            <h3>23. &lt;h2&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de segundo nivel.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h2&gt;Subtítulo&lt;/h2&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para dividir secciones principales.</p>
+                </div>
+            </div>
+
+            <h3>24. &lt;h3&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de tercer nivel.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h3&gt;Sección&lt;/h3&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Indica subsecciones dentro de h2.</p>
+                </div>
+            </div>
+
+            <h3>25. &lt;h4&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de cuarto nivel.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h4&gt;Subtema&lt;/h4&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa en estructuras más detalladas.</p>
+                </div>
+            </div>
+
+            <h3>26. &lt;h5&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de quinto nivel.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h5&gt;Detalle&lt;/h5&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Tiene menor jerarquía que h4.</p>
+                </div>
+            </div>
+
+            <h3>27. &lt;h6&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Encabezado de nivel más bajo.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;h6&gt;Nota&lt;/h6&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para detalles muy específicos.</p>
+                </div>
+            </div>
+
+            <h3>28. &lt;p&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un párrafo de texto.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;p&gt;Texto aquí&lt;/p&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Es uno de los elementos más utilizados.</p>
+                </div>
+            </div>
+
+            <h3>29. &lt;br&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta un salto de línea sin crear un nuevo párrafo.</p>
+                </div>
+                <div class="column">
+                    <p>Hola&lt;br&gt;Mundo</p>
+                </div>
+                <div class="column">
+                    <p>No necesita etiqueta de cierre.</p>
+                </div>
+            </div>
+
+            <h3>30. &lt;hr&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Crea una línea horizontal para dividir contenido.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;hr&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Representa un cambio temático.</p>
+                </div>
+            </div>
+            <h3>31. &lt;pre&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define texto preformateado. Mantiene los espacios, tabulaciones y saltos de línea tal como se escriben en el código.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;pre&gt;
+                    Texto    con    espacios
+                    y saltos de línea
+                    &lt;/pre&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa comúnmente para mostrar bloques de código o texto con formato exacto.</p>
+                </div>
+            </div>
+            <h3>32. &lt;blockquote&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa una cita extensa tomada de otra fuente o autor.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;blockquote&gt;Esta es una cita larga tomada de un libro.&lt;/blockquote&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede incluir el atributo <strong>cite</strong> para indicar la fuente original.</p>
+                </div>
+            </div>
+            <h3>33. &lt;q&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una cita corta en línea dentro de un párrafo.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;q&gt;El conocimiento es poder&lt;/q&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El navegador agrega comillas automáticamente alrededor del texto.</p>
+                </div>
+            </div>
+
+            <h2 id="formato">Formato de texto</h2>
+            <h3>34. &lt;b&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Aplica negrita al texto sin agregar importancia semántica.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;b&gt;Texto en negrita&lt;/b&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa solo para estilo visual, no para indicar relevancia.</p>
+                </div>
+            </div>
+            <h3>35. &lt;strong&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica que el texto tiene gran importancia o relevancia.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;strong&gt;Texto importante&lt;/strong&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Aporta significado semántico y se muestra en negrita.</p>
+                </div>
+            </div>
+            <h3>36. &lt;i&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Muestra texto en cursiva sin significado semántico adicional.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;i&gt;Texto en cursiva&lt;/i&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para términos técnicos o frases extranjeras.</p>
+                </div>
+            </div>
+            <h3>37. &lt;em&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica énfasis en el texto, cambiando el sentido de la oración.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;em&gt;Texto enfatizado&lt;/em&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Tiene valor semántico y se muestra en cursiva.</p>
+                </div>
+            </div>
+            <h3>38. &lt;u&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Subraya el texto visualmente.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;u&gt;Texto subrayado&lt;/u&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Actualmente se recomienda usar CSS para subrayado.</p>
+                </div>
+            </div>
+            <h3>39. &lt;mark&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Resalta texto como si estuviera marcado con un resaltador.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;mark&gt;Texto destacado&lt;/mark&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se muestra con fondo amarillo por defecto.</p>
+                </div>
+            </div>
+            <h3>40. &lt;small&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa texto secundario o de menor importancia.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;small&gt;Texto pequeño&lt;/small&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Reduce ligeramente el tamaño del texto.</p>
+                </div>
+            </div>
+            <h3>41. &lt;del&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica que un texto ha sido eliminado del documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;del&gt;Texto eliminado&lt;/del&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se muestra con una línea atravesada.</p>
+                </div>
+            </div>
+            <h3>42. &lt;ins&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica que un texto ha sido añadido al documento.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;ins&gt;Texto agregado&lt;/ins&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Generalmente se muestra subrayado.</p>
+                </div>
+            </div>
+            <h3>43. &lt;sub&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define texto en subíndice.</p>
+                </div>
+                <div class="column">
+                    <p>H&lt;sub&gt;2&lt;/sub&gt;O</p>
+                </div>
+                <div class="column">
+                    <p>Se usa en fórmulas químicas o matemáticas.</p>
+                </div>
+            </div>
+            <h3>44. &lt;sup&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define texto en superíndice.</p>
+                </div>
+                <div class="column">
+                    <p>x&lt;sup&gt;2&lt;/sup&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa en exponentes o referencias.</p>
+                </div>
+            </div>
+            <h3>45. &lt;code&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa fragmentos de código dentro del texto.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;code&gt;console.log("Hola")&lt;/code&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se muestra en fuente monoespaciada.</p>
+                </div>
+            </div>
+            <h3>46. &lt;kbd&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa entrada del teclado.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;kbd&gt;Ctrl + C&lt;/kbd&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa en tutoriales y documentación técnica.</p>
+                </div>
+            </div>
+            <h3>47. &lt;samp&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa salida de un programa o sistema.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;samp&gt;Error 404&lt;/samp&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se muestra en fuente monoespaciada.</p>
+                </div>
+            </div>
+            <h3>48. &lt;var&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una variable en contexto matemático o de programación.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;var&gt;x&lt;/var&gt; = 10</p>
+                </div>
+                <div class="column">
+                    <p>Generalmente se muestra en cursiva.</p>
+                </div>
+            </div>
+            <h3>49. &lt;cite&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica el título de una obra o referencia.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;cite&gt;Don Quijote de la Mancha&lt;/cite&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Suele mostrarse en cursiva.</p>
+                </div>
+            </div>
+            <h3>50. &lt;abbr&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una abreviatura o acrónimo.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;abbr title="Organización Mundial de la Salud"&gt;OMS&lt;/abbr&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El atributo title muestra el significado completo.</p>
+                </div>
+            </div>
+            <h3>51. &lt;dfn&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Indica el término que está siendo definido.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;dfn&gt;HTML&lt;/dfn&gt; es un lenguaje de marcado.</p>
+                </div>
+                <div class="column">
+                    <p>Se usa junto con una explicación o definición.</p>
+                </div>
+            </div>
+            <h3>52. &lt;time&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa una fecha u hora específica.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;time datetime="2026-02-26"&gt;26 de febrero de 2026&lt;/time&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El atributo datetime facilita la interpretación por buscadores.</p>
+                </div>
+            </div>
+
+            <h2 id="listas">Listas</h2>
+            <h3>53. &lt;ul&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una lista desordenada. Los elementos aparecen con viñetas.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;ul&gt;&lt;li&gt;Elemento 1&lt;/li&gt;&lt;/ul&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa cuando el orden de los elementos no es importante.</p>
+                </div>
+            </div>
+            <h3>54. &lt;ol&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una lista ordenada. Los elementos aparecen numerados.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;ol&gt;&lt;li&gt;Paso 1&lt;/li&gt;&lt;/ol&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa cuando el orden de los elementos sí es importante.</p>
+                </div>
+            </div>
+            <h3>55. &lt;li&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un elemento dentro de una lista &lt;ul&gt; o &lt;ol&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;li&gt;Elemento de lista&lt;/li&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe estar contenido dentro de una lista ordenada o desordenada.</p>
+                </div>
+            </div>
+            <h3>56. &lt;dl&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una lista de definiciones o descripciones.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;&lt;/dl&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa junto con &lt;dt&gt; y &lt;dd&gt;.</p>
+                </div>
+            </div>
+            <h3>57. &lt;dt&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un término dentro de una lista de definiciones.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;dt&gt;CSS&lt;/dt&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe colocarse dentro de &lt;dl&gt;.</p>
+                </div>
+            </div>
+            <h3>58. &lt;dd&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Describe o explica el término definido en &lt;dt&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;dd&gt;Lenguaje para estilos&lt;/dd&gt;</p>
+                </div>
+                <div class="column">
+                    <p>También debe estar dentro de &lt;dl&gt;.</p>
+                </div>
+            </div>
+
+            <h2 id="multimedia">Enlaces y multimedia</h2>
+            <h3>59. &lt;a&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un enlace o hipervínculo hacia otra página o recurso.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;a href="https://ejemplo.com"&gt;Visitar&lt;/a&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El atributo más usado es href para indicar la dirección.</p>
+                </div>
+            </div>
+            <h3>60. &lt;img&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta una imagen en la página web.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;img src="imagen.jpg" alt="Descripción"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Usa src para la ruta y alt para texto alternativo.</p>
+                </div>
+            </div>
+            <h3>61. &lt;audio&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta contenido de audio.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;audio controls&gt;&lt;source src="audio.mp3"&gt;&lt;/audio&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se suele usar con el atributo controls.</p>
+                </div>
+            </div>
+            <h3>62. &lt;video&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta contenido de video.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;video controls width="300"&gt;&lt;source src="video.mp4"&gt;&lt;/video&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Permite agregar múltiples formatos con &lt;source&gt;.</p>
+                </div>
+            </div>
+            <h3>63. &lt;source&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Especifica múltiples recursos multimedia para &lt;audio&gt; o &lt;video&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;source src="archivo.mp4" type="video/mp4"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Permite compatibilidad con distintos formatos.</p>
+                </div>
+            </div>
+            <h3>64. &lt;track&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define pistas de texto para &lt;video&gt; o &lt;audio&gt; (subtítulos).</p>
+                </div>
+                <div class="column">
+                    <p>&lt;track src="subtitulos.vtt" kind="subtitles"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para subtítulos, capítulos o descripciones.</p>
+                </div>
+            </div>
+            <h3>65. &lt;iframe&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta otra página web dentro de la actual.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;iframe src="https://ejemplo.com"&gt;&lt;/iframe&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Muy usado para mapas y videos embebidos.</p>
+                </div>
+            </div>
+            <h3>66. &lt;embed&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Inserta contenido externo como PDF o multimedia.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;embed src="archivo.pdf" width="300"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Permite mostrar recursos externos directamente.</p>
+                </div>
+            </div>
+            <h3>67. &lt;object&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Incorpora recursos externos como multimedia o aplicaciones.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;object data="archivo.pdf" type="application/pdf"&gt;&lt;/object&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede contener etiquetas &lt;param&gt;.</p>
+                </div>
+            </div>
+            <h3>68. &lt;param&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define parámetros para un objeto.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;param name="autoplay" value="true"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa dentro de &lt;object&gt;.</p>
+                </div>
+            </div>
+            <h3>69. &lt;map&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un mapa de imagen con áreas clicables.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;map name="mapa1"&gt;&lt;/map&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa junto con &lt;area&gt;.</p>
+                </div>
+            </div>
+            <h3>70. &lt;area&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un área clicable dentro de un mapa de imagen.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;area shape="rect" coords="0,0,100,100" href="pagina.html"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe estar dentro de &lt;map&gt;.</p>
+                </div>
+            </div>
+
+            <h2 id="tablas">Tablas</h2>
+            <h3>71. &lt;table&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una tabla en HTML.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;table&gt;&lt;/table&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene filas &lt;tr&gt; y celdas &lt;td&gt; o &lt;th&gt;.</p>
+                </div>
+            </div>
+            <h3>72. &lt;caption&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define el título o descripción de una tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;caption&gt;Tabla de usuarios&lt;/caption&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Debe colocarse justo después de &lt;table&gt;.</p>
+                </div>
+            </div>
+            <h3>73. &lt;thead&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa el contenido del encabezado de la tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene filas con encabezados &lt;th&gt;.</p>
+                </div>
+            </div>
+            <h3>74. &lt;tbody&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa el cuerpo principal de la tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Juan&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene los datos principales de la tabla.</p>
+                </div>
+            </div>
+            <h3>75. &lt;tfoot&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa el pie de la tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para totales o información final.</p>
+                </div>
+            </div>
+            <h3>76. &lt;tr&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una fila dentro de una tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;tr&gt;&lt;/tr&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene celdas &lt;td&gt; o encabezados &lt;th&gt;.</p>
+                </div>
+            </div>
+            <h3>77. &lt;th&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una celda de encabezado en una tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;th&gt;Nombre&lt;/th&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El texto aparece en negrita y centrado por defecto.</p>
+                </div>
+            </div>
+            <h3>78. &lt;td&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una celda de datos en una tabla.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;td&gt;Dato&lt;/td&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene información normal dentro de la tabla.</p>
+                </div>
+            </div>
+            <h3>79. &lt;colgroup&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa una o más columnas para aplicar estilos.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;colgroup&gt;&lt;col&gt;&lt;/colgroup&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se coloca dentro de &lt;table&gt; antes de &lt;thead&gt; o &lt;tbody&gt;.</p>
+                </div>
+            </div>
+            <h3>80. &lt;col&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define propiedades para una columna específica.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;col span="2"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa dentro de &lt;colgroup&gt;.</p>
+                </div>
+            </div>
+
+            <h2 id="formularios">Formularios</h2>
+            <h3>81. &lt;form&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un formulario para enviar datos al servidor.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;form action="procesar.php" method="post"&gt;&lt;/form&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene elementos como &lt;input&gt;, &lt;textarea&gt; y &lt;button&gt;.</p>
+                </div>
+            </div>
+            <h3>82. &lt;input&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un campo de entrada de datos.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;input type="text" name="nombre"&gt;</p>
+                </div>
+                <div class="column">
+                    <p>El atributo type define el tipo de campo.</p>
+                </div>
+            </div>
+            <h3>83. &lt;textarea&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un área de texto multilínea.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;textarea rows="4" cols="30"&gt;&lt;/textarea&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para comentarios o textos largos.</p>
+                </div>
+            </div>
+            <h3>84. &lt;button&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un botón clicable.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede ser submit, reset o button.</p>
+                </div>
+            </div>
+            <h3>85. &lt;select&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Crea una lista desplegable.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;select&gt;&lt;option&gt;Opción&lt;/option&gt;&lt;/select&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Contiene elementos &lt;option&gt;.</p>
+                </div>
+            </div>
+            <h3>86. &lt;option&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una opción dentro de un &lt;select&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;option value="1"&gt;Uno&lt;/option&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Representa cada elemento seleccionable.</p>
+                </div>
+            </div>
+            <h3>87. &lt;optgroup&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa opciones relacionadas dentro de un &lt;select&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;optgroup label="Grupo 1"&gt;&lt;/optgroup&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Organiza visualmente las opciones.</p>
+                </div>
+            </div>
+            <h3>88. &lt;label&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Asocia un texto descriptivo a un campo de formulario.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Mejora accesibilidad y usabilidad.</p>
+                </div>
+            </div>
+            <h3>89. &lt;fieldset&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Agrupa elementos relacionados dentro de un formulario.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;fieldset&gt;&lt;/fieldset&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Puede contener un &lt;legend&gt;.</p>
+                </div>
+            </div>
+            <h3>90. &lt;legend&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un título para un &lt;fieldset&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;legend&gt;Datos personales&lt;/legend&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Describe el grupo de campos.</p>
+                </div>
+            </div>
+            <h3>91. &lt;datalist&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una lista de opciones predefinidas para un &lt;input&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;datalist id="lista"&gt;&lt;option value="HTML"&gt;&lt;/datalist&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se enlaza con el atributo list del input.</p>
+                </div>
+            </div>
+            <h3>92. &lt;output&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Muestra el resultado de un cálculo.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;output&gt;Resultado&lt;/output&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa frecuentemente con JavaScript.</p>
+                </div>
+            </div>
+            <h3>93. &lt;progress&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Muestra el progreso de una tarea.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;progress value="50" max="100"&gt;&lt;/progress&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Indica porcentaje de avance.</p>
+                </div>
+            </div>
+            <h3>94. &lt;meter&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Representa una medida dentro de un rango.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;meter value="7" min="0" max="10"&gt;&lt;/meter&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para niveles como batería o puntuaciones.</p>
+                </div>
+            </div>
+
+            <h2 id="interactivas">Interactivas y gráficos</h2>
+            <h3>95. &lt;details&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Crea un contenido desplegable que el usuario puede mostrar u ocultar.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;details&gt;&lt;summary&gt;Ver más&lt;/summary&gt;Contenido oculto&lt;/details&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Funciona junto con la etiqueta &lt;summary&gt;.</p>
+                </div>
+            </div>
+            <h3>96. &lt;summary&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define el título visible de un elemento &lt;details&gt;.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;summary&gt;Más información&lt;/summary&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Al hacer clic muestra u oculta el contenido.</p>
+                </div>
+            </div>
+            <h3>97. &lt;dialog&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define una ventana de diálogo o cuadro modal.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;dialog open&gt;Mensaje&lt;/dialog&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se puede controlar con JavaScript.</p>
+                </div>
+            </div>
+            <h3>98. &lt;template&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define contenido que no se muestra hasta que se activa con JavaScript.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;template&gt;&lt;p&gt;Contenido oculto&lt;/p&gt;&lt;/template&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para clonar contenido dinámicamente.</p>
+                </div>
+            </div>
+            <h3>99. &lt;slot&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un marcador de posición en componentes Web.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;slot&gt;&lt;/slot&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa dentro de Web Components.</p>
+                </div>
+            </div>
+            <h3>100. &lt;canvas&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Permite dibujar gráficos mediante JavaScript.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;canvas width="200" height="100"&gt;&lt;/canvas&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa para juegos, gráficos y animaciones.</p>
+                </div>
+            </div>
+            <h3>101. &lt;svg&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define gráficos vectoriales escalables.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;svg width="100" height="100"&gt;&lt;/svg&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Permite crear formas y dibujos vectoriales.</p>
+                </div>
+            </div>
+            <h3>102. &lt;div&gt;</h3>
+            <div class="label-container">
+                <div class="column">
+                    <p>Define un contenedor genérico para agrupar elementos.</p>
+                </div>
+                <div class="column">
+                    <p>&lt;div&gt;Contenido&lt;/div&gt;</p>
+                </div>
+                <div class="column">
+                    <p>Se usa principalmente para diseño y estilos con CSS.</p>
+                </div>
+            </div>
+        </main>
+        <aside>
+            <h3>Grupos de etiquetas</h3>
+            <ul>
+                <li><a href="#estructura">Estructura básica del documento</li>
+                <li><a href="#semantica">Estructura semántica</li>
+                <li><a href="#encabezados">Encabezados y texto</li>
+                <li><a href="#formato">Formato de texto</li>
+                <li><a href="#listas">Listas</li>
+                <li><a href="#multimedia">Enlaces y multimedia</li>
+                <li><a href="#tablas">Tablas</li>
+                <li><a href="#formularios">Formularios</li>
+                <li><a href="#interactivas">Interactivas y gráficos</li>
+            </ul>
+            
+        </aside>
+
+    </div>
+
+</body>
+</html>
